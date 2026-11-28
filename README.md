@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0392-is-subsequence) |
+| [0509-fibonacci-number](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0509-fibonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -45,4 +46,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0455-assign-cookies) |
+## Math
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
