@@ -12,8 +12,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0338-counting-bits](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0338-counting-bits) |
+| [0392-is-subsequence](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0392-is-subsequence) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0338-counting-bits](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0338-counting-bits) |
+## Two Pointers
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0392-is-subsequence) |
+## String
+|  |
+| ------- |
+| [0392-is-subsequence](https://github.com/busanaboyinadileepkumar130036-boop/leetcode/tree/master/0392-is-subsequence) |
 <!---LeetCode Topics End-->
